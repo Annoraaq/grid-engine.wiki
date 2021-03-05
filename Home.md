@@ -7,6 +7,8 @@ This Phaser 3 plugin adds a grid-based (tile-based) movement to your game. Your 
 * Random movement
 * Random movement within radius
 * Follow other characters
+* Tile based collision detection
+* One-way collision detection
 * Online Examples
 
 [Online Examples](https://annoraaq.github.io/phaser-grid-movement-plugin/examples/)
