@@ -1,5 +1,3 @@
-# Introduction
-
 This Phaser 3 plugin adds a grid-based (tile-based) movement to your game. Your characters will be able to only move in whole tile sizes
 
 ## Features:
