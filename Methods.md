@@ -64,6 +64,6 @@
 
   Returns an Observable that will notify about every change of direction that is not part of a movement. This is the case if the character tries to walk towards a blocked tile. The character will turn but not move.
 
-* positionChanged(): Observable<{charId: string, exitTile: Phaser.Math.Vector2, enterTile: Phaser.Math.Vector2}>`
+* `positionChanged(): Observable<{charId: string, exitTile: Phaser.Math.Vector2, enterTile: Phaser.Math.Vector2}>`
 
   Returns an Observable that will notify about every change of tile position.
