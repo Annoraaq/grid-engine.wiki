@@ -6,6 +6,10 @@
 
   Returns the tile position of the character with the given id.
 
+* `isMoving(charId: string): boolean`
+
+  Returns `true` if the character is currently moving.
+
 * `moveLeft(charId: string): Phaser.Math.Vector2`
 
   Initiates movement of the character with the given id. If the character is already moving nothing happens. If the movement direction is currently blocked, the character will only turn towards that direction. Movement commands are **not** queued.
