@@ -10,6 +10,14 @@
 
   Returns `true` if the character is currently moving.
 
+* `getFacingDirection(charId: string): Direction`
+
+  Returns the direction the character is currently facing. At time of creation this is `down`. You can set the initial direction via `turnTowards()`.
+
+* `turnTowards(charId: string, direction: Direction): void`
+
+  Turns the character towards the given direction without moving it.
+
 * `moveLeft(charId: string): Phaser.Math.Vector2`
 
   Initiates movement of the character with the given id. If the character is already moving nothing happens. If the movement direction is currently blocked, the character will only turn towards that direction. Movement commands are **not** queued.
