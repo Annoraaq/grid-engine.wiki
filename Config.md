@@ -33,7 +33,7 @@ The data shape of the configuration object is described here.
 
   <img src="https://github.com/Annoraaq/phaser-grid-movement-plugin/blob/master/images/charIndex.png" width="400">
 
-  In case of [WalkingAnimationMapping](#WalkingAnimationMapping): Alternatively to providing a characterIndex you can also provide a custom frame mapping. This is especially handy if your spritesheet has a different arrangement of frames than you can see in the example image (4 rows with 3 columns). You can provide the frame number for every state of the character. If both, a `characterIndex` and a `walkingAnimationMapping` is set, the walkingAnimationMapping is given preference.
+  In case of [WalkingAnimationMapping](#WalkingAnimationMapping): Alternatively to providing a characterIndex you can also provide a custom frame mapping. This is especially handy if your spritesheet has a different arrangement of frames than you can see in the example image (4 rows with 3 columns). You can provide the frame number for every state of the character. If both, a `characterIndex` and a `walkingAnimationMapping` is set, the walkingAnimationMapping is given preference. For more details see the [custom walking animation mapping example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/custom-walking-animation-mapping/index.html)
 
 * `speed?: TileSizePerSecond` (optional, default: 4)
   
