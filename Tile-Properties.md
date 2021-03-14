@@ -1,4 +1,4 @@
-* `collides: boolean`
+* `gm_collide: boolean`
   
   If set to `true`, the tile will collide with characters.
 
