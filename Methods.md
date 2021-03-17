@@ -12,7 +12,7 @@
 
 * `getFacingDirection(charId: string): Direction`
 
-  Returns the direction the character is currently facing. At time of creation this is `down`. You can set the initial direction via `turnTowards()`.
+  Returns the direction the character is currently facing. At time of creation this is `down`.
 
 * `turnTowards(charId: string, direction: Direction): void`
 
