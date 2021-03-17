@@ -59,6 +59,9 @@ The data shape of the configuration object is described here.
 
   A custom y-offset for the sprite/container. For more details see the [custom offset example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/custom-offset/index.html)
 
+* `facingDirection?: Direction` (optional)
+Sets the direction the character is initially facing.
+
 ## WalkingAnimationMapping
 
 ```typescript
