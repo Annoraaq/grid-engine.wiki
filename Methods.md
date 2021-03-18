@@ -40,9 +40,9 @@
 
   Stops moving a character randomly.
 
-* `moveTo(charId: string, targetPos: Phaser.Math.Vector2): void`
+* `moveTo(charId: string, targetPos: Phaser.Math.Vector2, closestPointIfBlocked: boolean = false): void`
 
-  Initiates movement toward the specified `targetPos`. The movement will happen along one shortest path. If no such path exists, the character will repeatedly check for a path to open up and remain still in the meantime.
+  Initiates movement toward the specified `targetPos`. The movement will happen along one shortest path. If no such path exists, the character will repeatedly check for a path to open up and remain still in the meantime. If `closestPointIfBlocked` is set to `true`, the character will move to the closest point ([manhattan distance](https://en.wikipedia.org/wiki/Taxicab_geometry)) to `targetPos` that is reachable from `charId` in case that there does not exist a path between `charId` and the target.
 
 * `addCharacter(charData: CharacterData): void`
 
