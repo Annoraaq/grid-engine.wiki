@@ -52,9 +52,17 @@
 
   Checks whether a character with the given ID is registered.
 
+* `getAllCharacters(): string[]`
+
+  Returns all character IDs that are registered in the plugin.
+
 * `removeCharacter(charId: string)`
 
   Removes the character with the given ID from the plugin.
+
+* `removeAllCharacters()`
+
+  Removes all characters from the plugin.
 
 * `follow(charId: string, charIdToFollow: string, distance: number = 0, closestPointIfBlocked: boolean = false)`
 
