@@ -30,7 +30,7 @@
   Sets the speed in tiles per second for a character.
 
 * `setWalkingAnimationMapping(charId: string, walkingAnimationMapping: WalkingAnimationMapping): void`
-  Sets the [WalkingAnimationMapping](https://github.com/Annoraaq/phaser-grid-movement-plugin/wiki/Config#WalkingAnimationMapping) for a character.
+  Sets the [WalkingAnimationMapping](https://github.com/Annoraaq/grid-engine/wiki/Config#WalkingAnimationMapping) for a character.
 
 * `moveRandomly(charId: string, delay?: number = 0, radius?: number = -1): void`
   
