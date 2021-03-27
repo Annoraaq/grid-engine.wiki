@@ -1,4 +1,4 @@
-## Invalid Scene Plugin: gridMovementPlugin
+## Invalid Scene Plugin: gridEngine
 
 ![](https://snipboard.io/OXtASb.jpg)
 
@@ -6,13 +6,13 @@
 This error will prevent loading of the plugin, and can occur if your bundler doesn't require * as for commonjs modules. To resolve this, try changing the following line:
 
 ```typescript
-import * as GridMovementPlugin from "phaser-grid-movement-plugin";
+import * as GridEngine from "grid-engine";
 ```
 
 to
 
 ```typescript
-import GridMovementPlugin from "phaser-grid-movement-plugin";
+import GridEngine from "grid-engine";
 ```
 
 ## Clash with Phaser Physics Engine
