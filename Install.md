@@ -14,10 +14,10 @@ import * as GridMovementPlugin from "phaser-grid-movement-plugin";
 
 ## Web
 
-You can also download the GridMovementPlugin.min.js from the dist folder and import it via:
+You can also download the GridEngine.min.js from the dist folder and import it via:
 
 ```html
-<script src="GridMovementPlugin.min.js"></script>
+<script src="GridEngine.min.js"></script>
 ```
 
 In your GameConfig add:
@@ -30,9 +30,9 @@ const gameConfig = {
   plugins: {
     scene: [
       {
-        key: "gridMovementPlugin",
-        plugin: GridMovementPlugin,
-        mapping: "gridMovementPlugin",
+        key: "gridEngine",
+        plugin: GridEngine,
+        mapping: "gridEngine",
       },
     ],
   },
@@ -51,7 +51,7 @@ function create () {
 
   // ...
 
-  const gridMovementConfig = {
+  const gridEngineConfig = {
     characters: [{
       id: "player",
       sprite: playerSprite,
@@ -59,7 +59,7 @@ function create () {
     }],
   };
 
-  this.gridMovementPlugin.create(tilemap, gridMovementConfig);
+  this.gridEngine.create(tilemap, gridEngineConfig);
 
   // ...
 
