@@ -10,8 +10,8 @@ This Phaser 3 plugin adds a grid-based (tile-based) movement to your game. Your 
 * Tile based collision detection
 * One-way collision detection
 
-[Online Examples](https://annoraaq.github.io/phaser-grid-movement-plugin/examples/)
+[Online Examples](https://annoraaq.github.io/grid-engine/examples/)
 
-![](https://github.com/Annoraaq/phaser-grid-movement-plugin/raw/master/images/movement.gif)
+![](https://github.com/Annoraaq/grid-engine/raw/master/images/movement.gif)
 
-![](https://github.com/Annoraaq/phaser-grid-movement-plugin/raw/master/images/radius-movement.gif)
+![](https://github.com/Annoraaq/grid-engine/raw/master/images/radius-movement.gif)
