@@ -35,9 +35,9 @@ The data shape of the configuration object is described here.
   In case of number: The 0-based index of the character on the spritesheet.
   Here is an example image showing the character indices:
 
-  <img src="https://github.com/Annoraaq/phaser-grid-movement-plugin/blob/master/images/charIndex.png" width="400">
+  <img src="https://github.com/Annoraaq/grid-engine/blob/master/images/charIndex.png" width="400">
 
-  In case of [WalkingAnimationMapping](#WalkingAnimationMapping): Alternatively to providing a characterIndex you can also provide a custom frame mapping. This is especially handy if your spritesheet has a different arrangement of frames than you can see in the example image (4 rows with 3 columns). You can provide the frame number for every state of the character. If both, a `characterIndex` and a `walkingAnimationMapping` is set, the walkingAnimationMapping is given preference. For more details see the [custom walking animation mapping example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/custom-walking-animation-mapping/index.html)
+  In case of [WalkingAnimationMapping](#WalkingAnimationMapping): Alternatively to providing a characterIndex you can also provide a custom frame mapping. This is especially handy if your spritesheet has a different arrangement of frames than you can see in the example image (4 rows with 3 columns). You can provide the frame number for every state of the character. If both, a `characterIndex` and a `walkingAnimationMapping` is set, the walkingAnimationMapping is given preference. For more details see the [custom walking animation mapping example](https://github.com/Annoraaq/grid-engine/tree/master/docs/examples/custom-walking-animation-mapping/index.html)
 
 * `speed?: TileSizePerSecond` (optional, default: 4)
   
@@ -49,15 +49,15 @@ The data shape of the configuration object is described here.
 
 * `container?: Phaser.GameObjects.Container` (optional)
 
-  A container that holds the character's sprite. This can be used in order to move more game objects along with the sprite (for example a character's name or health bar). In order to position the container correctly on the tiles, it is necessary that you position the character's sprite on position (0, 0) in the container. For more details see the [container example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/container/index.html)
+  A container that holds the character's sprite. This can be used in order to move more game objects along with the sprite (for example a character's name or health bar). In order to position the container correctly on the tiles, it is necessary that you position the character's sprite on position (0, 0) in the container. For more details see the [container example](https://github.com/Annoraaq/grid-engine/tree/master/docs/examples/container/index.html)
 
 * `offsetX?: number` (optional)
 
-  A custom x-offset for the sprite/container. For more details see the [custom offset example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/custom-offset/index.html)
+  A custom x-offset for the sprite/container. For more details see the [custom offset example](https://github.com/Annoraaq/grid-engine/tree/master/docs/examples/custom-offset/index.html)
 
 * `offsetY?: number` (optional)
 
-  A custom y-offset for the sprite/container. For more details see the [custom offset example](https://github.com/Annoraaq/phaser-grid-movement-plugin/tree/master/docs/examples/custom-offset/index.html)
+  A custom y-offset for the sprite/container. For more details see the [custom offset example](https://github.com/Annoraaq/grid-engine/tree/master/docs/examples/custom-offset/index.html)
 
 * `facingDirection?: Direction` (optional)
 Sets the direction the character is initially facing.
